@@ -1,15 +1,5 @@
 {
   "records": {
-    "CVE-2026-130706": {
-      "fingerprint": "9eb4d6b05e8cfd88b9c4",
-      "first_seen": "2026-11-18T15:31:02.450345+00:00",
-      "last_seen": "2026-11-19T21:54:40.804654+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 37,
-      "zero_day_score": 3,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-130707": {
       "fingerprint": "da8103d460e669be8c3c",
       "first_seen": "2026-11-18T15:31:02.450345+00:00",
@@ -120368,10 +120358,22 @@
       "aliases": [],
       "candidate": false
     },
+    "CVE-2026-139994": {
+      "fingerprint": "14f61679f28181248a25",
+      "first_seen": "2026-12-01T02:31:47.342497+00:00",
+      "last_seen": "2026-12-01T02:31:47.342497+00:00",
+      "patch_status": "PATCHED",
+      "priority": 18,
+      "zero_day_score": 66,
+      "aliases": [
+        "GHSA-MJJ8-RXH9-Q8F5"
+      ],
+      "candidate": false
+    },
     "GHSA-4WHP-JX7J-XVRM": {
       "fingerprint": "7cdaa2734d775e2a28f5",
       "first_seen": "2026-12-01T02:25:23.019546+00:00",
-      "last_seen": "2026-12-01T02:30:43.603208+00:00",
+      "last_seen": "2026-12-01T02:31:47.342497+00:00",
       "patch_status": "PATCHED",
       "priority": 19,
       "zero_day_score": 78,
@@ -120381,7 +120383,7 @@
     "GHSA-R48V-R4VW-H9V8": {
       "fingerprint": "7cdaa2734d775e2a28f5",
       "first_seen": "2026-12-01T02:24:18.656932+00:00",
-      "last_seen": "2026-12-01T02:30:43.603208+00:00",
+      "last_seen": "2026-12-01T02:31:47.342497+00:00",
       "patch_status": "PATCHED",
       "priority": 19,
       "zero_day_score": 78,
@@ -120389,5 +120391,5 @@
       "candidate": true
     }
   },
-  "updated": "2026-12-01T02:30:43.608917+00:00"
+  "updated": "2026-12-01T02:31:47.661911+00:00"
 }
