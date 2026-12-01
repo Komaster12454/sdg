@@ -113458,16 +113458,6 @@
       "aliases": [],
       "candidate": false
     },
-    "CVE-2026-137188": {
-      "fingerprint": "a481798f1a429da536a4",
-      "first_seen": "2026-12-01T00:49:03.152772+00:00",
-      "last_seen": "2026-12-01T00:54:59.978448+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-137189": {
       "fingerprint": "a481798f1a429da536a4",
       "first_seen": "2026-12-01T00:49:03.152772+00:00",
@@ -120393,7 +120383,19 @@
         "GHSA-5XHM-P3JX-2FMC"
       ],
       "candidate": false
+    },
+    "CVE-2026-137188": {
+      "fingerprint": "a8919f19eb530e633f80",
+      "first_seen": "2026-12-01T00:49:03.152772+00:00",
+      "last_seen": "2026-12-01T01:15:41.426482+00:00",
+      "patch_status": "PATCHED",
+      "priority": 24,
+      "zero_day_score": 66,
+      "aliases": [
+        "GHSA-R32G-3HFV-H4JJ"
+      ],
+      "candidate": false
     }
   },
-  "updated": "2026-12-01T01:14:36.054514+00:00"
+  "updated": "2026-12-01T01:15:41.620661+00:00"
 }
