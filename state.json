@@ -1,15 +1,5 @@
 {
   "records": {
-    "CVE-2026-131843": {
-      "fingerprint": "5a067f14d4015e2636b4",
-      "first_seen": "2026-11-18T00:21:04.962905+00:00",
-      "last_seen": "2026-11-22T00:41:57.212586+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-131847": {
       "fingerprint": "012d9ddac305fc5fcb0c",
       "first_seen": "2026-11-18T00:21:04.962905+00:00",
@@ -120463,7 +120453,7 @@
     "CVE-2026-68538": {
       "fingerprint": "baf3a9685f24407ebb03",
       "first_seen": "2026-12-04T21:13:54.574984+00:00",
-      "last_seen": "2026-12-04T21:15:00.856233+00:00",
+      "last_seen": "2026-12-04T21:16:06.724107+00:00",
       "patch_status": "PATCHED",
       "priority": 30,
       "zero_day_score": 76,
@@ -120471,7 +120461,19 @@
         "GHSA-395P-PJ7R-JM42"
       ],
       "candidate": false
+    },
+    "CVE-2026-68548": {
+      "fingerprint": "d4e3f1912cb532bd7ac3",
+      "first_seen": "2026-12-04T21:16:06.724107+00:00",
+      "last_seen": "2026-12-04T21:16:06.724107+00:00",
+      "patch_status": "PATCHED",
+      "priority": 37,
+      "zero_day_score": 76,
+      "aliases": [
+        "GHSA-VM84-8C4P-64HX"
+      ],
+      "candidate": false
     }
   },
-  "updated": "2026-12-04T21:15:00.860886+00:00"
+  "updated": "2026-12-04T21:16:06.961521+00:00"
 }
