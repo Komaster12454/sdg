@@ -121694,28 +121694,6 @@
       "aliases": [],
       "candidate": true
     },
-    "CVE-2026-33439": {
-      "fingerprint": "46951d0a73b1fb0f8c5c",
-      "first_seen": "2026-12-09T00:47:06.751034+00:00",
-      "last_seen": "2026-12-09T00:52:38.245017+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 25,
-      "zero_day_score": 38,
-      "aliases": [],
-      "candidate": false
-    },
-    "CVE-2026-39244": {
-      "fingerprint": "4163e4f7e1b6622b4945",
-      "first_seen": "2026-12-09T00:50:25.207402+00:00",
-      "last_seen": "2026-12-09T00:52:38.245017+00:00",
-      "patch_status": "PATCHED",
-      "priority": 30,
-      "zero_day_score": 76,
-      "aliases": [
-        "GHSA-XCPC-8H2W-3J85"
-      ],
-      "candidate": false
-    },
     "GHSA-8RRX-5C4M-WHXC": {
       "fingerprint": "19b357b2db1c7d5260a4",
       "first_seen": "2026-12-09T00:43:40.476463+00:00",
@@ -121726,10 +121704,32 @@
       "aliases": [],
       "candidate": true
     },
+    "CVE-2026-33439": {
+      "fingerprint": "46951d0a73b1fb0f8c5c",
+      "first_seen": "2026-12-09T00:47:06.751034+00:00",
+      "last_seen": "2026-12-09T00:54:11.804469+00:00",
+      "patch_status": "UNKNOWN",
+      "priority": 25,
+      "zero_day_score": 38,
+      "aliases": [],
+      "candidate": false
+    },
+    "CVE-2026-39244": {
+      "fingerprint": "4163e4f7e1b6622b4945",
+      "first_seen": "2026-12-09T00:50:25.207402+00:00",
+      "last_seen": "2026-12-09T00:54:11.804469+00:00",
+      "patch_status": "PATCHED",
+      "priority": 30,
+      "zero_day_score": 76,
+      "aliases": [
+        "GHSA-XCPC-8H2W-3J85"
+      ],
+      "candidate": false
+    },
     "GHSA-VWCW-R26R-22CC": {
       "fingerprint": "394cd2bcd50ac27927db",
       "first_seen": "2026-12-09T00:47:06.751034+00:00",
-      "last_seen": "2026-12-09T00:52:38.245017+00:00",
+      "last_seen": "2026-12-09T00:54:11.804469+00:00",
       "patch_status": "PATCHED",
       "priority": 50,
       "zero_day_score": 88,
@@ -121737,5 +121737,5 @@
       "candidate": true
     }
   },
-  "updated": "2026-12-09T00:52:38.249675+00:00"
+  "updated": "2026-12-09T00:54:11.809230+00:00"
 }
