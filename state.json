@@ -1,15 +1,5 @@
 {
   "records": {
-    "CVE-2026-136462": {
-      "fingerprint": "a481798f1a429da536a4",
-      "first_seen": "2026-11-26T15:19:32.320052+00:00",
-      "last_seen": "2026-11-26T20:39:11.753958+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-136488": {
       "fingerprint": "a481798f1a429da536a4",
       "first_seen": "2026-11-26T15:18:16.770603+00:00",
@@ -121697,17 +121687,29 @@
     "CVE-2026-33439": {
       "fingerprint": "46951d0a73b1fb0f8c5c",
       "first_seen": "2026-12-09T00:47:06.751034+00:00",
-      "last_seen": "2026-12-09T00:49:18.926914+00:00",
+      "last_seen": "2026-12-09T00:50:25.207402+00:00",
       "patch_status": "UNKNOWN",
       "priority": 25,
       "zero_day_score": 38,
       "aliases": [],
       "candidate": false
     },
+    "CVE-2026-39244": {
+      "fingerprint": "4163e4f7e1b6622b4945",
+      "first_seen": "2026-12-09T00:50:25.207402+00:00",
+      "last_seen": "2026-12-09T00:50:25.207402+00:00",
+      "patch_status": "PATCHED",
+      "priority": 30,
+      "zero_day_score": 76,
+      "aliases": [
+        "GHSA-XCPC-8H2W-3J85"
+      ],
+      "candidate": false
+    },
     "GHSA-8RRX-5C4M-WHXC": {
       "fingerprint": "19b357b2db1c7d5260a4",
       "first_seen": "2026-12-09T00:43:40.476463+00:00",
-      "last_seen": "2026-12-09T00:49:18.926914+00:00",
+      "last_seen": "2026-12-09T00:50:25.207402+00:00",
       "patch_status": "PATCHED",
       "priority": 45,
       "zero_day_score": 78,
@@ -121717,7 +121719,7 @@
     "GHSA-CX9C-3CC5-GG94": {
       "fingerprint": "25a2f25995811ba4aa79",
       "first_seen": "2026-12-09T00:42:28.580238+00:00",
-      "last_seen": "2026-12-09T00:49:18.926914+00:00",
+      "last_seen": "2026-12-09T00:50:25.207402+00:00",
       "patch_status": "PATCHED",
       "priority": 43,
       "zero_day_score": 78,
@@ -121727,7 +121729,7 @@
     "GHSA-VWCW-R26R-22CC": {
       "fingerprint": "394cd2bcd50ac27927db",
       "first_seen": "2026-12-09T00:47:06.751034+00:00",
-      "last_seen": "2026-12-09T00:49:18.926914+00:00",
+      "last_seen": "2026-12-09T00:50:25.207402+00:00",
       "patch_status": "PATCHED",
       "priority": 50,
       "zero_day_score": 88,
@@ -121735,5 +121737,5 @@
       "candidate": true
     }
   },
-  "updated": "2026-12-09T00:49:18.931585+00:00"
+  "updated": "2026-12-09T00:50:25.446629+00:00"
 }
