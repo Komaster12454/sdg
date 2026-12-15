@@ -1,17 +1,5 @@
 {
   "records": {
-    "CVE-2026-137197": {
-      "fingerprint": "6c8b85a75623efa92817",
-      "first_seen": "2026-12-01T00:49:03.152772+00:00",
-      "last_seen": "2026-12-04T20:02:17.917131+00:00",
-      "patch_status": "PATCHED",
-      "priority": 32,
-      "zero_day_score": 76,
-      "aliases": [
-        "GHSA-W3GC-668G-RF8F"
-      ],
-      "candidate": false
-    },
     "CVE-2026-132750": {
       "fingerprint": "86e00c8d7ab1d70944aa",
       "first_seen": "2026-11-19T00:18:59.935624+00:00",
@@ -121928,16 +121916,6 @@
       "aliases": [],
       "candidate": false
     },
-    "CVE-2026-122553": {
-      "fingerprint": "4a5b6f0ed712fb970e41",
-      "first_seen": "2026-12-08T20:37:29.690562+00:00",
-      "last_seen": "2026-12-15T16:56:45.977208+00:00",
-      "patch_status": "PATCHED",
-      "priority": 31,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-132412": {
       "fingerprint": "b56067e4d4d8f76d61f2",
       "first_seen": "2026-12-15T16:48:48.326797+00:00",
@@ -121948,10 +121926,20 @@
       "aliases": [],
       "candidate": false
     },
+    "CVE-2026-122553": {
+      "fingerprint": "4a5b6f0ed712fb970e41",
+      "first_seen": "2026-12-08T20:37:29.690562+00:00",
+      "last_seen": "2026-12-15T16:57:53.504541+00:00",
+      "patch_status": "PATCHED",
+      "priority": 31,
+      "zero_day_score": 0,
+      "aliases": [],
+      "candidate": false
+    },
     "CVE-2026-14783": {
       "fingerprint": "460a32a3fa48fc5a210e",
       "first_seen": "2026-12-15T16:54:28.585706+00:00",
-      "last_seen": "2026-12-15T16:56:45.977208+00:00",
+      "last_seen": "2026-12-15T16:57:53.504541+00:00",
       "patch_status": "PATCHED",
       "priority": 17,
       "zero_day_score": 66,
@@ -121963,13 +121951,23 @@
     "CVE-2026-71515": {
       "fingerprint": "bb1af289c9709489cd3e",
       "first_seen": "2026-12-15T16:54:28.585706+00:00",
-      "last_seen": "2026-12-15T16:56:45.977208+00:00",
+      "last_seen": "2026-12-15T16:57:53.504541+00:00",
       "patch_status": "UNKNOWN",
       "priority": 5,
       "zero_day_score": 30,
       "aliases": [],
       "candidate": false
+    },
+    "GHSA-VP5H-XH25-44WF": {
+      "fingerprint": "62a75e27175f43df3d63",
+      "first_seen": "2026-12-15T16:57:53.504541+00:00",
+      "last_seen": "2026-12-15T16:57:53.504541+00:00",
+      "patch_status": "PATCHED",
+      "priority": 22,
+      "zero_day_score": 88,
+      "aliases": [],
+      "candidate": true
     }
   },
-  "updated": "2026-12-15T16:56:45.982122+00:00"
+  "updated": "2026-12-15T16:57:53.794930+00:00"
 }
