@@ -20970,16 +20970,6 @@
       "aliases": [],
       "candidate": false
     },
-    "CVE-2026-120350": {
-      "fingerprint": "54fd22b4a0dc7f549e34",
-      "first_seen": "2026-12-11T18:21:54.583475+00:00",
-      "last_seen": "2026-12-11T19:32:32.013070+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-120378": {
       "fingerprint": "e15121ca1b9d3f10257c",
       "first_seen": "2026-12-11T14:28:53.152890+00:00",
@@ -120759,7 +120749,7 @@
     "CVE-2016-6827": {
       "fingerprint": "b042433bad5eecd45d94",
       "first_seen": "2026-12-18T23:15:18.278645+00:00",
-      "last_seen": "2026-12-18T23:18:55.405862+00:00",
+      "last_seen": "2026-12-18T23:20:00.930444+00:00",
       "patch_status": "UNKNOWN",
       "priority": 26,
       "zero_day_score": 0,
@@ -120769,7 +120759,7 @@
     "CVE-2026-110737": {
       "fingerprint": "4d76ea3226d49a9d8e79",
       "first_seen": "2026-12-18T23:17:49.318519+00:00",
-      "last_seen": "2026-12-18T23:18:55.405862+00:00",
+      "last_seen": "2026-12-18T23:20:00.930444+00:00",
       "patch_status": "UNPATCHED",
       "priority": 10,
       "zero_day_score": 76,
@@ -120778,10 +120768,22 @@
       ],
       "candidate": false
     },
+    "CVE-2026-120350": {
+      "fingerprint": "11c4128a6a4282e3388c",
+      "first_seen": "2026-12-11T18:21:54.583475+00:00",
+      "last_seen": "2026-12-18T23:20:00.930444+00:00",
+      "patch_status": "UNPATCHED",
+      "priority": 10,
+      "zero_day_score": 76,
+      "aliases": [
+        "GHSA-25PM-C39M-65GR"
+      ],
+      "candidate": false
+    },
     "CVE-2026-15920": {
       "fingerprint": "547fd7887ec28789e3ef",
       "first_seen": "2026-12-18T23:16:42.780553+00:00",
-      "last_seen": "2026-12-18T23:18:55.405862+00:00",
+      "last_seen": "2026-12-18T23:20:00.930444+00:00",
       "patch_status": "PATCHED",
       "priority": 24,
       "zero_day_score": 66,
@@ -120793,7 +120795,7 @@
     "CVE-2026-34583": {
       "fingerprint": "6bee105cf1b35429ef92",
       "first_seen": "2026-12-18T23:14:11.835580+00:00",
-      "last_seen": "2026-12-18T23:18:55.405862+00:00",
+      "last_seen": "2026-12-18T23:20:00.930444+00:00",
       "patch_status": "PATCHED",
       "priority": 30,
       "zero_day_score": 76,
@@ -120803,5 +120805,5 @@
       "candidate": false
     }
   },
-  "updated": "2026-12-18T23:18:55.409431+00:00"
+  "updated": "2026-12-18T23:20:01.568853+00:00"
 }
