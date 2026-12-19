@@ -1,15 +1,5 @@
 {
   "records": {
-    "CVE-2026-145609": {
-      "fingerprint": "7a545b9fc2dc3471f4db",
-      "first_seen": "2026-12-06T01:20:46.799827+00:00",
-      "last_seen": "2026-12-09T23:27:12.053143+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 28,
-      "zero_day_score": 8,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-145613": {
       "fingerprint": "4f24a470944c230ce0d9",
       "first_seen": "2026-12-06T01:20:46.799827+00:00",
@@ -120704,10 +120694,22 @@
       "aliases": [],
       "candidate": false
     },
+    "CVE-2026-57133": {
+      "fingerprint": "6b9de048fa0d7b06e6c9",
+      "first_seen": "2026-12-19T00:52:56.406963+00:00",
+      "last_seen": "2026-12-19T00:52:56.406963+00:00",
+      "patch_status": "PATCHED",
+      "priority": 35,
+      "zero_day_score": 76,
+      "aliases": [
+        "GHSA-5JV7-2MJM-H6QJ"
+      ],
+      "candidate": false
+    },
     "CVE-2026-57142": {
       "fingerprint": "bfb3e381b2dcb6bcdd29",
       "first_seen": "2026-12-19T00:51:51.226057+00:00",
-      "last_seen": "2026-12-19T00:51:51.226057+00:00",
+      "last_seen": "2026-12-19T00:52:56.406963+00:00",
       "patch_status": "PATCHED",
       "priority": 31,
       "zero_day_score": 76,
@@ -120719,7 +120721,7 @@
     "CVE-2026-57144": {
       "fingerprint": "5395e2782b555ccb68b0",
       "first_seen": "2026-12-19T00:48:38.164106+00:00",
-      "last_seen": "2026-12-19T00:51:51.226057+00:00",
+      "last_seen": "2026-12-19T00:52:56.406963+00:00",
       "patch_status": "PATCHED",
       "priority": 35,
       "zero_day_score": 76,
@@ -120731,7 +120733,7 @@
     "CVE-2026-57146": {
       "fingerprint": "98175d4890f49f448ec8",
       "first_seen": "2026-12-19T00:50:46.121073+00:00",
-      "last_seen": "2026-12-19T00:51:51.226057+00:00",
+      "last_seen": "2026-12-19T00:52:56.406963+00:00",
       "patch_status": "PATCHED",
       "priority": 30,
       "zero_day_score": 76,
@@ -120741,5 +120743,5 @@
       "candidate": false
     }
   },
-  "updated": "2026-12-19T00:51:51.484715+00:00"
+  "updated": "2026-12-19T00:52:56.684184+00:00"
 }
