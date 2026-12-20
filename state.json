@@ -7592,28 +7592,8 @@
       "aliases": [],
       "candidate": false
     },
-    "CVE-2026-120702": {
-      "fingerprint": "056e7a0154786f2e57fb",
-      "first_seen": "2026-12-08T21:19:18.184185+00:00",
-      "last_seen": "2026-12-11T00:51:52.422829+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-120704": {
       "fingerprint": "c4868b9b948a677cbb27",
-      "first_seen": "2026-12-08T21:19:18.184185+00:00",
-      "last_seen": "2026-12-11T00:51:52.422829+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
-    "CVE-2026-120708": {
-      "fingerprint": "4634d8b2a61fa51d571e",
       "first_seen": "2026-12-08T21:19:18.184185+00:00",
       "last_seen": "2026-12-11T00:51:52.422829+00:00",
       "patch_status": "UNKNOWN",
@@ -120788,10 +120768,34 @@
       "aliases": [],
       "candidate": false
     },
+    "CVE-2026-120702": {
+      "fingerprint": "8c6bc904f978f407e771",
+      "first_seen": "2026-12-08T21:19:18.184185+00:00",
+      "last_seen": "2026-12-20T02:11:11.392820+00:00",
+      "patch_status": "PATCHED",
+      "priority": 0,
+      "zero_day_score": 76,
+      "aliases": [
+        "GHSA-8W5H-Q76F-7MC7"
+      ],
+      "candidate": false
+    },
+    "CVE-2026-120708": {
+      "fingerprint": "fa941fedfc553700d3da",
+      "first_seen": "2026-12-08T21:19:18.184185+00:00",
+      "last_seen": "2026-12-20T02:11:11.392820+00:00",
+      "patch_status": "PATCHED",
+      "priority": 0,
+      "zero_day_score": 76,
+      "aliases": [
+        "GHSA-9J5H-Q8XC-HPPQ"
+      ],
+      "candidate": false
+    },
     "CVE-2026-99491": {
       "fingerprint": "04961b8006ead1f9f58a",
       "first_seen": "2026-11-19T15:23:36.641005+00:00",
-      "last_seen": "2026-12-20T02:10:05.346935+00:00",
+      "last_seen": "2026-12-20T02:11:11.392820+00:00",
       "patch_status": "UNKNOWN",
       "priority": 5,
       "zero_day_score": 30,
@@ -120799,5 +120803,5 @@
       "candidate": false
     }
   },
-  "updated": "2026-12-20T02:10:05.350448+00:00"
+  "updated": "2026-12-20T02:11:11.691814+00:00"
 }
