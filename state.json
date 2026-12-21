@@ -1,15 +1,5 @@
 {
   "records": {
-    "ZD-CAND-910D59F148CF": {
-      "fingerprint": "9da8dc631d70cfb37ea8",
-      "first_seen": "2026-12-16T20:35:34.923406+00:00",
-      "last_seen": "2026-12-16T20:44:32.741851+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 37,
-      "zero_day_score": 58,
-      "aliases": [],
-      "candidate": true
-    },
     "CVE-2025-1974": {
       "fingerprint": "6d17820bd6b70d79bab1",
       "first_seen": "2026-12-16T21:07:28.153478+00:00",
@@ -121005,7 +120995,7 @@
     "CVE-2024-31317": {
       "fingerprint": "d874f958309005603a06",
       "first_seen": "2026-12-21T16:39:06.808143+00:00",
-      "last_seen": "2026-12-21T16:40:13.879403+00:00",
+      "last_seen": "2026-12-21T16:41:19.965781+00:00",
       "patch_status": "UNKNOWN",
       "priority": 5,
       "zero_day_score": 30,
@@ -121015,7 +121005,7 @@
     "CVE-2026-106444": {
       "fingerprint": "2f334eb8645cf1e6833f",
       "first_seen": "2026-12-21T16:36:46.237357+00:00",
-      "last_seen": "2026-12-21T16:40:13.879403+00:00",
+      "last_seen": "2026-12-21T16:41:19.965781+00:00",
       "patch_status": "PATCHED",
       "priority": 18,
       "zero_day_score": 66,
@@ -121027,13 +121017,25 @@
     "CVE-2026-124104": {
       "fingerprint": "8fe9f5b2fc136f4589d1",
       "first_seen": "2026-12-08T22:31:39.497117+00:00",
-      "last_seen": "2026-12-21T16:40:13.879403+00:00",
+      "last_seen": "2026-12-21T16:41:19.965781+00:00",
       "patch_status": "PATCHED",
       "priority": 22,
       "zero_day_score": 0,
       "aliases": [],
       "candidate": false
+    },
+    "CVE-2026-33941": {
+      "fingerprint": "2592a933800f6b3aff59",
+      "first_seen": "2026-12-21T16:41:19.965781+00:00",
+      "last_seen": "2026-12-21T16:41:19.965781+00:00",
+      "patch_status": "PATCHED",
+      "priority": 32,
+      "zero_day_score": 76,
+      "aliases": [
+        "GHSA-XJPJ-3MR7-GCPF"
+      ],
+      "candidate": false
     }
   },
-  "updated": "2026-12-21T16:40:13.882757+00:00"
+  "updated": "2026-12-21T16:41:20.200752+00:00"
 }
