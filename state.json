@@ -1,25 +1,5 @@
 {
   "records": {
-    "CVE-2026-148001": {
-      "fingerprint": "f886e7d9c71b11dd2dd4",
-      "first_seen": "2026-12-09T04:29:27.812649+00:00",
-      "last_seen": "2026-12-17T14:26:22.251451+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 35,
-      "zero_day_score": 1,
-      "aliases": [],
-      "candidate": false
-    },
-    "CVE-2026-148011": {
-      "fingerprint": "d55821ce4a8557610d5b",
-      "first_seen": "2026-12-09T04:29:27.812649+00:00",
-      "last_seen": "2026-12-17T14:26:22.251451+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 44,
-      "zero_day_score": 1,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-148021": {
       "fingerprint": "026192e9d9d76658ef36",
       "first_seen": "2026-12-09T04:29:27.812649+00:00",
@@ -120800,10 +120780,34 @@
       ],
       "candidate": false
     },
+    "CVE-2026-134164": {
+      "fingerprint": "26c499bb66d61bdba79e",
+      "first_seen": "2026-12-21T22:55:06.569285+00:00",
+      "last_seen": "2026-12-21T22:55:06.569285+00:00",
+      "patch_status": "PATCHED",
+      "priority": 30,
+      "zero_day_score": 76,
+      "aliases": [
+        "GHSA-GVWC-5HR5-44P8"
+      ],
+      "candidate": false
+    },
+    "CVE-2026-51994": {
+      "fingerprint": "8e8b9f99d0ad9d4c3343",
+      "first_seen": "2026-12-21T22:55:06.569285+00:00",
+      "last_seen": "2026-12-21T22:55:06.569285+00:00",
+      "patch_status": "UNPATCHED",
+      "priority": 46,
+      "zero_day_score": 86,
+      "aliases": [
+        "GHSA-8RRR-XX35-4Q6H"
+      ],
+      "candidate": false
+    },
     "CVE-2026-51995": {
       "fingerprint": "aa9b0c530a39d5a7bcfc",
       "first_seen": "2026-12-21T22:53:58.797234+00:00",
-      "last_seen": "2026-12-21T22:53:58.797234+00:00",
+      "last_seen": "2026-12-21T22:55:06.569285+00:00",
       "patch_status": "UNPATCHED",
       "priority": 40,
       "zero_day_score": 86,
@@ -120815,7 +120819,7 @@
     "CVE-2026-52001": {
       "fingerprint": "6cf6857f0fe4c90d9514",
       "first_seen": "2026-12-21T22:53:58.797234+00:00",
-      "last_seen": "2026-12-21T22:53:58.797234+00:00",
+      "last_seen": "2026-12-21T22:55:06.569285+00:00",
       "patch_status": "UNPATCHED",
       "priority": 40,
       "zero_day_score": 86,
@@ -120827,7 +120831,7 @@
     "ZD-CAND-502D34842323": {
       "fingerprint": "9ea886ee6e7cce620420",
       "first_seen": "2026-12-21T22:48:24.440987+00:00",
-      "last_seen": "2026-12-21T22:53:58.797234+00:00",
+      "last_seen": "2026-12-21T22:55:06.569285+00:00",
       "patch_status": "UNKNOWN",
       "priority": 17,
       "zero_day_score": 48,
@@ -120835,5 +120839,5 @@
       "candidate": true
     }
   },
-  "updated": "2026-12-21T22:53:59.165368+00:00"
+  "updated": "2026-12-21T22:55:06.835360+00:00"
 }
