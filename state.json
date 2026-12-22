@@ -1,15 +1,5 @@
 {
   "records": {
-    "CVE-2026-109478": {
-      "fingerprint": "585594ca541d65df71d9",
-      "first_seen": "2026-11-10T20:31:05.285821+00:00",
-      "last_seen": "2026-12-18T00:41:55.292619+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-109480": {
       "fingerprint": "80e2059978472a0f19cb",
       "first_seen": "2026-11-24T15:16:44.907107+00:00",
@@ -120757,7 +120747,7 @@
     "CVE-2025-29927": {
       "fingerprint": "3d2e7c2e0451e1385be9",
       "first_seen": "2026-12-07T10:21:35.665088+00:00",
-      "last_seen": "2026-12-22T16:53:17.586578+00:00",
+      "last_seen": "2026-12-22T16:54:25.114685+00:00",
       "patch_status": "PATCHED",
       "priority": 98,
       "zero_day_score": 81,
@@ -120769,7 +120759,7 @@
     "CVE-2026-145930": {
       "fingerprint": "def840db0806b3f48579",
       "first_seen": "2026-12-16T17:28:17.148477+00:00",
-      "last_seen": "2026-12-22T16:53:17.586578+00:00",
+      "last_seen": "2026-12-22T16:54:25.114685+00:00",
       "patch_status": "UNKNOWN",
       "priority": 23,
       "zero_day_score": 38,
@@ -120779,7 +120769,7 @@
     "CVE-2026-40217": {
       "fingerprint": "c2964d8a2090880b024b",
       "first_seen": "2026-12-22T16:48:47.143509+00:00",
-      "last_seen": "2026-12-22T16:53:17.586578+00:00",
+      "last_seen": "2026-12-22T16:54:25.114685+00:00",
       "patch_status": "PATCHED",
       "priority": 94,
       "zero_day_score": 81,
@@ -120787,7 +120777,19 @@
         "GHSA-WXXX-GVQV-XP7P"
       ],
       "candidate": false
+    },
+    "CVE-2026-42208": {
+      "fingerprint": "db269f5319d22ce7d70e",
+      "first_seen": "2026-12-22T16:54:25.114685+00:00",
+      "last_seen": "2026-12-22T16:54:25.114685+00:00",
+      "patch_status": "PATCHED",
+      "priority": 99,
+      "zero_day_score": 81,
+      "aliases": [
+        "GHSA-R75F-5X8P-QVMC"
+      ],
+      "candidate": false
     }
   },
-  "updated": "2026-12-22T16:53:17.591959+00:00"
+  "updated": "2026-12-22T16:54:25.399719+00:00"
 }
