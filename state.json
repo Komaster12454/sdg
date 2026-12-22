@@ -1,15 +1,5 @@
 {
   "records": {
-    "CVE-2026-136815": {
-      "fingerprint": "212d41bc1a43070afbf7",
-      "first_seen": "2026-12-08T21:25:28.612376+00:00",
-      "last_seen": "2026-12-17T18:30:46.133850+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 27,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-136816": {
       "fingerprint": "08c9c56e2f83204d0d77",
       "first_seen": "2026-12-08T21:26:44.830693+00:00",
@@ -120918,10 +120908,22 @@
       "aliases": [],
       "candidate": false
     },
+    "CVE-2026-144407": {
+      "fingerprint": "27845c8d2cff54646a2b",
+      "first_seen": "2026-12-22T05:09:02.998862+00:00",
+      "last_seen": "2026-12-22T05:09:02.998862+00:00",
+      "patch_status": "UNPATCHED",
+      "priority": 38,
+      "zero_day_score": 86,
+      "aliases": [
+        "GHSA-7356-3Q55-JVXM"
+      ],
+      "candidate": false
+    },
     "CVE-2026-157031": {
       "fingerprint": "e84bf26fc14f5a37122d",
       "first_seen": "2026-12-22T03:19:02.246219+00:00",
-      "last_seen": "2026-12-22T05:07:58.856947+00:00",
+      "last_seen": "2026-12-22T05:09:02.998862+00:00",
       "patch_status": "UNKNOWN",
       "priority": 23,
       "zero_day_score": 38,
@@ -120931,7 +120933,7 @@
     "ZD-CAND-110076690173": {
       "fingerprint": "0d5ea8d28c187cc8a4a5",
       "first_seen": "2026-12-22T05:00:24.237543+00:00",
-      "last_seen": "2026-12-22T05:07:58.856947+00:00",
+      "last_seen": "2026-12-22T05:09:02.998862+00:00",
       "patch_status": "UNKNOWN",
       "priority": 16,
       "zero_day_score": 45,
@@ -120939,5 +120941,5 @@
       "candidate": true
     }
   },
-  "updated": "2026-12-22T05:07:58.860464+00:00"
+  "updated": "2026-12-22T05:09:03.321926+00:00"
 }
