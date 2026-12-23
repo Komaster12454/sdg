@@ -1,15 +1,5 @@
 {
   "records": {
-    "CVE-2026-67374": {
-      "fingerprint": "6fce43149691ad2a3dcf",
-      "first_seen": "2026-12-18T00:40:39.874255+00:00",
-      "last_seen": "2026-12-18T00:41:55.292619+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-67375": {
       "fingerprint": "586264f88f8e2d492f25",
       "first_seen": "2026-12-18T00:40:39.874255+00:00",
@@ -121139,7 +121129,7 @@
     "CVE-2026-110985": {
       "fingerprint": "661af8b9ad361d502948",
       "first_seen": "2026-12-23T21:57:27.286547+00:00",
-      "last_seen": "2026-12-23T21:59:44.394658+00:00",
+      "last_seen": "2026-12-23T22:01:08.359073+00:00",
       "patch_status": "PATCHED",
       "priority": 36,
       "zero_day_score": 76,
@@ -121151,7 +121141,7 @@
     "CVE-2026-111108": {
       "fingerprint": "c2bfee000ae89982077a",
       "first_seen": "2026-12-23T21:57:27.286547+00:00",
-      "last_seen": "2026-12-23T21:59:44.394658+00:00",
+      "last_seen": "2026-12-23T22:01:08.359073+00:00",
       "patch_status": "UNPATCHED",
       "priority": 46,
       "zero_day_score": 86,
@@ -121163,7 +121153,7 @@
     "CVE-2026-111115": {
       "fingerprint": "03c2070c7e67b59dae3a",
       "first_seen": "2026-12-23T21:57:27.286547+00:00",
-      "last_seen": "2026-12-23T21:59:44.394658+00:00",
+      "last_seen": "2026-12-23T22:01:08.359073+00:00",
       "patch_status": "PATCHED",
       "priority": 36,
       "zero_day_score": 76,
@@ -121175,13 +121165,25 @@
     "CVE-2026-114015": {
       "fingerprint": "ba40f3ff7149ca8cac7a",
       "first_seen": "2026-12-21T21:18:22.177209+00:00",
-      "last_seen": "2026-12-23T21:59:44.394658+00:00",
+      "last_seen": "2026-12-23T22:01:08.359073+00:00",
       "patch_status": "UNKNOWN",
       "priority": 5,
       "zero_day_score": 30,
       "aliases": [],
       "candidate": false
+    },
+    "CVE-2026-55560": {
+      "fingerprint": "f344b49440d23c51eae0",
+      "first_seen": "2026-12-23T22:01:08.359073+00:00",
+      "last_seen": "2026-12-23T22:01:08.359073+00:00",
+      "patch_status": "PATCHED",
+      "priority": 29,
+      "zero_day_score": 76,
+      "aliases": [
+        "GHSA-WM65-64RQ-RH8R"
+      ],
+      "candidate": false
     }
   },
-  "updated": "2026-12-23T21:59:44.399905+00:00"
+  "updated": "2026-12-23T22:01:09.645783+00:00"
 }
