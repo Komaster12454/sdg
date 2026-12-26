@@ -118440,16 +118440,6 @@
       "aliases": [],
       "candidate": false
     },
-    "CVE-2026-160384": {
-      "fingerprint": "d558226ed0fb75fd77fb",
-      "first_seen": "2026-12-26T20:19:33.950797+00:00",
-      "last_seen": "2026-12-26T20:28:19.572174+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 21,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-99490": {
       "fingerprint": "04961b8006ead1f9f58a",
       "first_seen": "2026-11-19T15:23:36.641005+00:00",
@@ -119453,16 +119443,6 @@
     "CVE-2026-158660": {
       "fingerprint": "4634d8b2a61fa51d571e",
       "first_seen": "2026-12-25T14:20:19.122322+00:00",
-      "last_seen": "2026-12-26T20:36:02.053648+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
-    "CVE-2026-158706": {
-      "fingerprint": "a481798f1a429da536a4",
-      "first_seen": "2026-12-26T19:18:27.832412+00:00",
       "last_seen": "2026-12-26T20:36:02.053648+00:00",
       "patch_status": "UNKNOWN",
       "priority": 0,
@@ -120750,16 +120730,6 @@
       "aliases": [],
       "candidate": false
     },
-    "CVE-2026-160301": {
-      "fingerprint": "a481798f1a429da536a4",
-      "first_seen": "2026-12-26T16:20:41.886316+00:00",
-      "last_seen": "2026-12-26T20:36:02.053648+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-160329": {
       "fingerprint": "a481798f1a429da536a4",
       "first_seen": "2026-12-26T18:20:07.179694+00:00",
@@ -120950,50 +120920,94 @@
       "aliases": [],
       "candidate": false
     },
-    "CVE-2026-160385": {
-      "fingerprint": "ae4db2303ec80da0be95",
-      "first_seen": "2026-12-26T21:19:14.258806+00:00",
-      "last_seen": "2026-12-26T21:28:19.835240+00:00",
+    "CVE-2026-158706": {
+      "fingerprint": "981584a767529492a1c2",
+      "first_seen": "2026-12-26T19:18:27.832412+00:00",
+      "last_seen": "2026-12-26T21:30:32.560773+00:00",
       "patch_status": "UNKNOWN",
-      "priority": 27,
-      "zero_day_score": 0,
-      "aliases": [],
+      "priority": 0,
+      "zero_day_score": 51,
+      "aliases": [
+        "GHSA-6R7M-67MW-WP52"
+      ],
+      "candidate": false
+    },
+    "CVE-2026-160301": {
+      "fingerprint": "148afa07b80fc0d23a0e",
+      "first_seen": "2026-12-26T16:20:41.886316+00:00",
+      "last_seen": "2026-12-26T21:30:32.560773+00:00",
+      "patch_status": "UNKNOWN",
+      "priority": 0,
+      "zero_day_score": 51,
+      "aliases": [
+        "GHSA-C43V-382H-GGW8"
+      ],
+      "candidate": false
+    },
+    "CVE-2026-160384": {
+      "fingerprint": "fb4b9f200d75d6a0b679",
+      "first_seen": "2026-12-26T20:19:33.950797+00:00",
+      "last_seen": "2026-12-26T21:30:32.560773+00:00",
+      "patch_status": "UNKNOWN",
+      "priority": 0,
+      "zero_day_score": 51,
+      "aliases": [
+        "GHSA-9MM4-7WRF-29MQ"
+      ],
+      "candidate": false
+    },
+    "CVE-2026-160385": {
+      "fingerprint": "de0cd3ab093a70d4288b",
+      "first_seen": "2026-12-26T21:19:14.258806+00:00",
+      "last_seen": "2026-12-26T21:30:32.560773+00:00",
+      "patch_status": "UNKNOWN",
+      "priority": 0,
+      "zero_day_score": 51,
+      "aliases": [
+        "GHSA-FV28-9M8M-53CF"
+      ],
       "candidate": false
     },
     "CVE-2026-160386": {
-      "fingerprint": "8aaa570701973352472f",
+      "fingerprint": "10cc25c3aab50c28acfe",
       "first_seen": "2026-12-26T21:19:14.258806+00:00",
-      "last_seen": "2026-12-26T21:28:19.835240+00:00",
+      "last_seen": "2026-12-26T21:30:32.560773+00:00",
       "patch_status": "UNKNOWN",
-      "priority": 25,
-      "zero_day_score": 0,
-      "aliases": [],
+      "priority": 0,
+      "zero_day_score": 51,
+      "aliases": [
+        "GHSA-RVJ8-7HJR-JW4W"
+      ],
       "candidate": false
     },
     "CVE-2026-160387": {
-      "fingerprint": "ae4db2303ec80da0be95",
+      "fingerprint": "c34bbbedc908dac85fac",
       "first_seen": "2026-12-26T21:19:14.258806+00:00",
-      "last_seen": "2026-12-26T21:28:19.835240+00:00",
+      "last_seen": "2026-12-26T21:30:32.560773+00:00",
       "patch_status": "UNKNOWN",
-      "priority": 27,
-      "zero_day_score": 0,
-      "aliases": [],
+      "priority": 0,
+      "zero_day_score": 51,
+      "aliases": [
+        "GHSA-M6VJ-43R7-WPVQ"
+      ],
       "candidate": false
     },
     "CVE-2026-160389": {
-      "fingerprint": "ae4db2303ec80da0be95",
+      "fingerprint": "1220dfd97ad95c54c6e3",
       "first_seen": "2026-12-26T21:19:14.258806+00:00",
-      "last_seen": "2026-12-26T21:28:19.835240+00:00",
+      "last_seen": "2026-12-26T21:30:32.560773+00:00",
       "patch_status": "UNKNOWN",
-      "priority": 27,
-      "zero_day_score": 0,
-      "aliases": [],
+      "priority": 0,
+      "zero_day_score": 51,
+      "aliases": [
+        "GHSA-87VP-5W9H-FJ7Q"
+      ],
       "candidate": false
     },
     "CVE-2026-43499": {
       "fingerprint": "b1871067e06a8d2cd310",
       "first_seen": "2026-07-22T03:35:12.970215+00:00",
-      "last_seen": "2026-12-26T21:29:27.175857+00:00",
+      "last_seen": "2026-12-26T21:30:32.560773+00:00",
       "patch_status": "UNKNOWN",
       "priority": 5,
       "zero_day_score": 30,
@@ -121001,5 +121015,5 @@
       "candidate": false
     }
   },
-  "updated": "2026-12-26T21:29:27.181989+00:00"
+  "updated": "2026-12-26T21:30:32.918173+00:00"
 }
