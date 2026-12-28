@@ -1,15 +1,5 @@
 {
   "records": {
-    "CVE-2026-153049": {
-      "fingerprint": "a481798f1a429da536a4",
-      "first_seen": "2026-12-18T16:20:11.063715+00:00",
-      "last_seen": "2026-12-19T00:42:12.550031+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-153050": {
       "fingerprint": "a481798f1a429da536a4",
       "first_seen": "2026-12-18T16:18:50.804554+00:00",
@@ -116644,16 +116634,6 @@
       "aliases": [],
       "candidate": false
     },
-    "GHSA-PPCF-545X-Q33P": {
-      "fingerprint": "e84bf26fc14f5a37122d",
-      "first_seen": "2026-12-27T20:45:59.287379+00:00",
-      "last_seen": "2026-12-27T20:45:59.287379+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 32,
-      "zero_day_score": 38,
-      "aliases": [],
-      "candidate": true
-    },
     "CVE-2026-99235": {
       "fingerprint": "366defe24ee8d9ef601a",
       "first_seen": "2026-12-17T11:13:27.522732+00:00",
@@ -121125,13 +121105,33 @@
     "CVE-2014-0160": {
       "fingerprint": "c3bb053fdf10dc3c218e",
       "first_seen": "2026-12-28T04:12:55.901916+00:00",
-      "last_seen": "2026-12-28T04:15:06.022302+00:00",
+      "last_seen": "2026-12-28T04:16:12.212139+00:00",
       "patch_status": "UNKNOWN",
       "priority": 67,
       "zero_day_score": 35,
       "aliases": [],
       "candidate": false
+    },
+    "GHSA-G58Q-JVWR-X3PG": {
+      "fingerprint": "bb1af289c9709489cd3e",
+      "first_seen": "2026-12-28T04:16:12.212139+00:00",
+      "last_seen": "2026-12-28T04:16:12.212139+00:00",
+      "patch_status": "UNKNOWN",
+      "priority": 12,
+      "zero_day_score": 30,
+      "aliases": [],
+      "candidate": true
+    },
+    "GHSA-PPCF-545X-Q33P": {
+      "fingerprint": "bb1af289c9709489cd3e",
+      "first_seen": "2026-12-27T20:45:59.287379+00:00",
+      "last_seen": "2026-12-28T04:16:12.212139+00:00",
+      "patch_status": "UNKNOWN",
+      "priority": 12,
+      "zero_day_score": 30,
+      "aliases": [],
+      "candidate": true
     }
   },
-  "updated": "2026-12-28T04:15:06.030072+00:00"
+  "updated": "2026-12-28T04:16:12.812994+00:00"
 }
