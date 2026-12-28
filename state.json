@@ -1,15 +1,5 @@
 {
   "records": {
-    "CVE-2026-155654": {
-      "fingerprint": "a481798f1a429da536a4",
-      "first_seen": "2026-12-18T13:19:41.147905+00:00",
-      "last_seen": "2026-12-19T00:42:12.550031+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-155655": {
       "fingerprint": "a481798f1a429da536a4",
       "first_seen": "2026-12-18T13:18:20.846589+00:00",
@@ -120958,10 +120948,32 @@
       "aliases": [],
       "candidate": false
     },
+    "CVE-2026-99491": {
+      "fingerprint": "04961b8006ead1f9f58a",
+      "first_seen": "2026-11-19T15:23:36.641005+00:00",
+      "last_seen": "2026-12-28T15:54:42.601315+00:00",
+      "patch_status": "UNKNOWN",
+      "priority": 5,
+      "zero_day_score": 30,
+      "aliases": [],
+      "candidate": false
+    },
+    "CVE-2026-32245": {
+      "fingerprint": "f57ce1a7f19b4ca7a93a",
+      "first_seen": "2026-12-28T15:55:49.711900+00:00",
+      "last_seen": "2026-12-28T15:55:49.711900+00:00",
+      "patch_status": "PATCHED",
+      "priority": 26,
+      "zero_day_score": 66,
+      "aliases": [
+        "GHSA-XG2Q-62G2-CVCM"
+      ],
+      "candidate": false
+    },
     "CVE-2026-32246": {
       "fingerprint": "8aa6fdb5c6b36cf76076",
       "first_seen": "2026-12-28T15:49:11.817695+00:00",
-      "last_seen": "2026-12-28T15:54:42.601315+00:00",
+      "last_seen": "2026-12-28T15:55:49.711900+00:00",
       "patch_status": "PATCHED",
       "priority": 34,
       "zero_day_score": 76,
@@ -120973,23 +120985,13 @@
     "CVE-2026-33555": {
       "fingerprint": "09125b6999e5f1784681",
       "first_seen": "2026-12-28T15:46:57.844948+00:00",
-      "last_seen": "2026-12-28T15:54:42.601315+00:00",
+      "last_seen": "2026-12-28T15:55:49.711900+00:00",
       "patch_status": "PATCHED",
       "priority": 34,
       "zero_day_score": 0,
       "aliases": [],
       "candidate": false
-    },
-    "CVE-2026-99491": {
-      "fingerprint": "04961b8006ead1f9f58a",
-      "first_seen": "2026-11-19T15:23:36.641005+00:00",
-      "last_seen": "2026-12-28T15:54:42.601315+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 5,
-      "zero_day_score": 30,
-      "aliases": [],
-      "candidate": false
     }
   },
-  "updated": "2026-12-28T15:54:42.605840+00:00"
+  "updated": "2026-12-28T15:55:50.232318+00:00"
 }
