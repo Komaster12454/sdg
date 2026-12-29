@@ -118832,16 +118832,6 @@
       "aliases": [],
       "candidate": false
     },
-    "CVE-2026-162009": {
-      "fingerprint": "a481798f1a429da536a4",
-      "first_seen": "2026-12-29T19:28:50.237761+00:00",
-      "last_seen": "2026-12-29T23:35:47.325603+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-162010": {
       "fingerprint": "a481798f1a429da536a4",
       "first_seen": "2026-12-29T20:41:57.715009+00:00",
@@ -120588,18 +120578,6 @@
       ],
       "candidate": false
     },
-    "CVE-2026-161993": {
-      "fingerprint": "ced1592e6d36633d3b5b",
-      "first_seen": "2026-12-29T20:41:57.715009+00:00",
-      "last_seen": "2026-12-29T23:48:00.861762+00:00",
-      "patch_status": "PATCHED",
-      "priority": 0,
-      "zero_day_score": 66,
-      "aliases": [
-        "GHSA-FV35-HR65-FH5C"
-      ],
-      "candidate": false
-    },
     "GHSA-P3JP-9V83-76W9": {
       "fingerprint": "f7bebf3793c7d61107d8",
       "first_seen": "2026-12-29T23:39:08.869865+00:00",
@@ -120609,7 +120587,31 @@
       "zero_day_score": 88,
       "aliases": [],
       "candidate": true
+    },
+    "CVE-2026-161993": {
+      "fingerprint": "ced1592e6d36633d3b5b",
+      "first_seen": "2026-12-29T20:41:57.715009+00:00",
+      "last_seen": "2026-12-29T23:49:06.646930+00:00",
+      "patch_status": "PATCHED",
+      "priority": 0,
+      "zero_day_score": 66,
+      "aliases": [
+        "GHSA-FV35-HR65-FH5C"
+      ],
+      "candidate": false
+    },
+    "CVE-2026-162009": {
+      "fingerprint": "768deb30aac3b903914a",
+      "first_seen": "2026-12-29T19:28:50.237761+00:00",
+      "last_seen": "2026-12-29T23:49:06.646930+00:00",
+      "patch_status": "PATCHED",
+      "priority": 0,
+      "zero_day_score": 66,
+      "aliases": [
+        "GHSA-4FQ2-59RH-C7CW"
+      ],
+      "candidate": false
     }
   },
-  "updated": "2026-12-29T23:48:00.867171+00:00"
+  "updated": "2026-12-29T23:49:06.968722+00:00"
 }
