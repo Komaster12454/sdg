@@ -1,15 +1,5 @@
 {
   "records": {
-    "CVE-2026-140259": {
-      "fingerprint": "461df8172b86f79b1a43",
-      "first_seen": "2026-12-21T04:33:02.754374+00:00",
-      "last_seen": "2026-12-23T00:40:34.450375+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-140276": {
       "fingerprint": "0876afc0cd3d9958bd70",
       "first_seen": "2026-12-21T04:33:02.754374+00:00",
@@ -120475,7 +120465,7 @@
     "CVE-2026-56623": {
       "fingerprint": "54d03dc810d1a4d3c6f2",
       "first_seen": "2026-12-30T17:43:48.859191+00:00",
-      "last_seen": "2026-12-30T17:44:55.460108+00:00",
+      "last_seen": "2026-12-30T17:46:06.996342+00:00",
       "patch_status": "PATCHED",
       "priority": 28,
       "zero_day_score": 76,
@@ -120484,10 +120474,22 @@
       ],
       "candidate": false
     },
+    "CVE-2026-56624": {
+      "fingerprint": "18451faa9ffc242ad3f5",
+      "first_seen": "2026-12-30T17:46:06.996342+00:00",
+      "last_seen": "2026-12-30T17:46:06.996342+00:00",
+      "patch_status": "PATCHED",
+      "priority": 29,
+      "zero_day_score": 76,
+      "aliases": [
+        "GHSA-J262-JH5J-P4FW"
+      ],
+      "candidate": false
+    },
     "ZD-CAND-ACC0340D0C57": {
       "fingerprint": "0d5ea8d28c187cc8a4a5",
       "first_seen": "2026-12-30T17:42:41.512215+00:00",
-      "last_seen": "2026-12-30T17:44:55.460108+00:00",
+      "last_seen": "2026-12-30T17:46:06.996342+00:00",
       "patch_status": "UNKNOWN",
       "priority": 16,
       "zero_day_score": 45,
@@ -120495,5 +120497,5 @@
       "candidate": true
     }
   },
-  "updated": "2026-12-30T17:44:55.464922+00:00"
+  "updated": "2026-12-30T17:46:07.570417+00:00"
 }
