@@ -1,15 +1,5 @@
 {
   "records": {
-    "CVE-2026-150856": {
-      "fingerprint": "54fd22b4a0dc7f549e34",
-      "first_seen": "2026-12-22T09:18:45.857672+00:00",
-      "last_seen": "2026-12-23T00:40:34.450375+00:00",
-      "patch_status": "UNKNOWN",
-      "priority": 0,
-      "zero_day_score": 0,
-      "aliases": [],
-      "candidate": false
-    },
     "CVE-2026-150912": {
       "fingerprint": "627b37e23c9b1c67abdd",
       "first_seen": "2026-12-17T11:32:48.186212+00:00",
@@ -120558,10 +120548,22 @@
       "aliases": [],
       "candidate": false
     },
+    "CVE-2026-44615": {
+      "fingerprint": "4fe50a6517888a6cc35a",
+      "first_seen": "2026-12-31T00:08:13.476883+00:00",
+      "last_seen": "2026-12-31T00:08:13.476883+00:00",
+      "patch_status": "PATCHED",
+      "priority": 26,
+      "zero_day_score": 66,
+      "aliases": [
+        "GHSA-5J5V-R5QF-P5C4"
+      ],
+      "candidate": false
+    },
     "CVE-2026-62391": {
       "fingerprint": "b451dd1ec98f685e3ec0",
       "first_seen": "2026-12-31T00:03:45.531706+00:00",
-      "last_seen": "2026-12-31T00:07:06.239440+00:00",
+      "last_seen": "2026-12-31T00:08:13.476883+00:00",
       "patch_status": "PATCHED",
       "priority": 32,
       "zero_day_score": 76,
@@ -120573,7 +120575,7 @@
     "CVE-2026-66755": {
       "fingerprint": "61f91963924dcce64109",
       "first_seen": "2026-12-31T00:02:36.031917+00:00",
-      "last_seen": "2026-12-31T00:07:06.239440+00:00",
+      "last_seen": "2026-12-31T00:08:13.476883+00:00",
       "patch_status": "PATCHED",
       "priority": 30,
       "zero_day_score": 66,
@@ -120585,7 +120587,7 @@
     "CVE-2026-66756": {
       "fingerprint": "9aa20b47c0324de41a12",
       "first_seen": "2026-12-31T00:02:36.031917+00:00",
-      "last_seen": "2026-12-31T00:07:06.239440+00:00",
+      "last_seen": "2026-12-31T00:08:13.476883+00:00",
       "patch_status": "PATCHED",
       "priority": 0,
       "zero_day_score": 66,
@@ -120595,5 +120597,5 @@
       "candidate": false
     }
   },
-  "updated": "2026-12-31T00:07:06.247959+00:00"
+  "updated": "2026-12-31T00:08:13.988351+00:00"
 }
